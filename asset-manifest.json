@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/danielespleeptracker/static/css/main.e6c13ad2.css",
+    "main.js": "/danielespleeptracker/static/js/main.2fecdc24.js",
+    "static/js/453.fad323a5.chunk.js": "/danielespleeptracker/static/js/453.fad323a5.chunk.js",
+    "index.html": "/danielespleeptracker/index.html",
+    "main.e6c13ad2.css.map": "/danielespleeptracker/static/css/main.e6c13ad2.css.map",
+    "main.2fecdc24.js.map": "/danielespleeptracker/static/js/main.2fecdc24.js.map",
+    "453.fad323a5.chunk.js.map": "/danielespleeptracker/static/js/453.fad323a5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.2fecdc24.js"
+  ]
+}
